@@ -25,3 +25,4 @@ live link
 https://devnova-code-companion.lovable.app/
 ---
 Developed with ❤️ using Lovable.
+Created by laiba
